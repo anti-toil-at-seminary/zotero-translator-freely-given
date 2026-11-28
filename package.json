@@ -1,0 +1,35 @@
+{
+  "dependencies": {
+  },
+  "name": "zotero-translator-freely-given",
+  "description": "Zotero translator to better interact with structured Bible data from Freely Given",
+  "version": "0.1.0",
+  "main": "FreelyGiven.js",
+  "scripts": {
+		"test": "eslint .",
+		"lint": "eslint",
+		"lint:linter": "eslint --no-ignore .ci"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anti-toil-at-seminary/zotero-translator-freely-given.git"
+  },
+  "keywords": [
+    "zotero"
+  ],
+  "author": "Dandelion Good",
+  "license": "GPL-3.0",
+  "bugs": {
+    "url": "https://github.com/anti-toil-at-seminary/zotero-translator-freely-given/issues"
+  },
+	"devDependencies": {
+    "chalk": "^6.0.1",
+    "@playwright/test": "^1.64.1",
+		"@zotero/eslint-config": "^1.0.8",
+		"clarinet": "^0.12.6",
+		"eslint": "^9.22.0",
+		"eslint-plugin-zotero-translator": "file:.ci/eslint-plugin-zotero-translator",
+		"selenium-webdriver": "^4.34.0"
+	},
+  "homepage": "https://github.com/anti-toil-at-seminary/zotero-translator-freely-given#readme"
+}
